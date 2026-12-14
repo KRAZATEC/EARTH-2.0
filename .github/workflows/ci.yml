@@ -1,15 +1,20 @@
 name: Earth checks
 on: [push, pull_request]
+permissions:
+  contents: read
 jobs:
   pilot:
-    runs-on: ubuntu-latest
+    # The locked Playwright browser supports Ubuntu 24.04.
+    runs-on: ubuntu-24.04
+    env:
+      UV_PYTHON: "3.13"
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 22
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v10.4.2
       - run: make setup
       - run: uv run --directory services ruff check earth migrations tests
-      - run: uv run --directory services playwright install --with-deps chromium
+      - run: uv run --directory services playwright install --with-deps --only-shell chromium
       - run: make migrate seed test
