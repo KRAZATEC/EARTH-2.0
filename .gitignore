@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.venv/
+__pycache__/
+*.db*
+*.log
+.cache/
+.pytest_cache/
+.ruff_cache/
+raw/
+*.pyc
+test-results/

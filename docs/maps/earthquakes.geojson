@@ -1,0 +1,2000 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.0916,
+          28.3407
+        ]
+      },
+      "properties": {
+        "Place": "98 km NW of Amagi, Japan",
+        "Magnitude": 4.5,
+        "Depth (km)": 142.7,
+        "UTC": "2026-12-14 07:01",
+        "USGS": "us7000u63h",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7045,
+          -23.9656
+        ]
+      },
+      "properties": {
+        "Place": "236 km E of Inhambane, Mozambique",
+        "Magnitude": 4.9,
+        "Depth (km)": 10,
+        "UTC": "2026-12-14 06:41",
+        "USGS": "us7000u63f",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          156.0153,
+          -7.5759
+        ]
+      },
+      "properties": {
+        "Place": "108 km WNW of Gizo, Solomon Islands",
+        "Magnitude": 5.1,
+        "Depth (km)": 95.48,
+        "UTC": "2026-12-14 04:55",
+        "USGS": "us7000u639",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.0963,
+          -60.3389
+        ]
+      },
+      "properties": {
+        "Place": "South Sandwich Islands region",
+        "Magnitude": 4.9,
+        "Depth (km)": 10,
+        "UTC": "2026-12-14 03:07",
+        "USGS": "us7000u62v",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -173.1255,
+          -15.6923
+        ]
+      },
+      "properties": {
+        "Place": "77 km ENE of Hihifo, Tonga",
+        "Magnitude": 5.2,
+        "Depth (km)": 10,
+        "UTC": "2026-12-14 02:09",
+        "USGS": "us7000u62m",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.4709,
+          16.2543
+        ]
+      },
+      "properties": {
+        "Place": "5 km ESE of Santa Catarina Roatina, Mexico",
+        "Magnitude": 5.2,
+        "Depth (km)": 10,
+        "UTC": "2026-12-13 22:09",
+        "USGS": "us7000u61z",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.3263,
+          13.0392
+        ]
+      },
+      "properties": {
+        "Place": "21 km ENE of Bagacay, Philippines",
+        "Magnitude": 4.6,
+        "Depth (km)": 85.83,
+        "UTC": "2026-12-13 22:03",
+        "USGS": "us7000u61x",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.3684,
+          35.8443
+        ]
+      },
+      "properties": {
+        "Place": "73 km ENE of Dingxi, China",
+        "Magnitude": 5.4,
+        "Depth (km)": 10,
+        "UTC": "2026-12-13 21:13",
+        "USGS": "us7000u61t",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.6626,
+          51.7446
+        ]
+      },
+      "properties": {
+        "Place": "266 km ESE of Attu Station, Alaska",
+        "Magnitude": 5.4,
+        "Depth (km)": 10,
+        "UTC": "2026-12-13 19:45",
+        "USGS": "us7000u61d",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2795,
+          -6.1878
+        ]
+      },
+      "properties": {
+        "Place": "144 km ESE of Kimbe, Papua New Guinea",
+        "Magnitude": 5.1,
+        "Depth (km)": 10,
+        "UTC": "2026-12-13 18:15",
+        "USGS": "us7000u616",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -176.7433,
+          -21.2741
+        ]
+      },
+      "properties": {
+        "Place": "150 km W of Houma, Tonga",
+        "Magnitude": 4.8,
+        "Depth (km)": 232.82,
+        "UTC": "2026-12-13 17:13",
+        "USGS": "us7000u612",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.7133,
+          39.4607
+        ]
+      },
+      "properties": {
+        "Place": "19 km WNW of Ōtsuchi, Japan",
+        "Magnitude": 4.7,
+        "Depth (km)": 66.05,
+        "UTC": "2026-12-13 16:53",
+        "USGS": "us7000u611",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.5833,
+          38.9154
+        ]
+      },
+      "properties": {
+        "Place": "43 km NNW of Malfa, Italy",
+        "Magnitude": 4.7,
+        "Depth (km)": 299.12,
+        "UTC": "2026-12-13 13:27",
+        "USGS": "us7000u60k",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.169,
+          -6.5506
+        ]
+      },
+      "properties": {
+        "Place": "253 km NNE of Lospalos, Timor Leste",
+        "Magnitude": 4.5,
+        "Depth (km)": 304.53,
+        "UTC": "2026-12-13 13:06",
+        "USGS": "us7000u60h",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.4399,
+          -30.6675
+        ]
+      },
+      "properties": {
+        "Place": "24 km WSW of Ovalle, Chile",
+        "Magnitude": 4.6,
+        "Depth (km)": 58.1,
+        "UTC": "2026-12-13 12:41",
+        "USGS": "us7000u609",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.98,
+          13.8559
+        ]
+      },
+      "properties": {
+        "Place": "110 km SW of Brisas Barra de Suchiate, Mexico",
+        "Magnitude": 4.5,
+        "Depth (km)": 10,
+        "UTC": "2026-12-13 10:34",
+        "USGS": "us7000u5zs",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.7936,
+          13.0897
+        ]
+      },
+      "properties": {
+        "Place": "212 km ESE of Yigo Village, Guam",
+        "Magnitude": 5,
+        "Depth (km)": 10,
+        "UTC": "2026-12-13 08:55",
+        "USGS": "us7000u5zg",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          165.6932,
+          -10.8235
+        ]
+      },
+      "properties": {
+        "Place": "15 km SW of Lata, Solomon Islands",
+        "Magnitude": 5.1,
+        "Depth (km)": 10,
+        "UTC": "2026-12-13 08:39",
+        "USGS": "us7000u5za",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.2507,
+          12.8571
+        ]
+      },
+      "properties": {
+        "Place": "64 km SW of Merizo Village, Guam",
+        "Magnitude": 4.6,
+        "Depth (km)": 6.99,
+        "UTC": "2026-12-13 07:52",
+        "USGS": "us7000u5z8",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.1467,
+          -4.0636
+        ]
+      },
+      "properties": {
+        "Place": "83 km SSE of Amahai, Indonesia",
+        "Magnitude": 4.5,
+        "Depth (km)": 115.3,
+        "UTC": "2026-12-13 06:06",
+        "USGS": "us7000u5yi",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.2791,
+          8.372
+        ]
+      },
+      "properties": {
+        "Place": "96 km ENE of Barcelona, Philippines",
+        "Magnitude": 4.6,
+        "Depth (km)": 10,
+        "UTC": "2026-12-13 04:16",
+        "USGS": "us7000u5y4",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.5522,
+          -6.381
+        ]
+      },
+      "properties": {
+        "Place": "28 km SSW of Mendi, Papua New Guinea",
+        "Magnitude": 4.9,
+        "Depth (km)": 10,
+        "UTC": "2026-12-13 01:51",
+        "USGS": "us7000u5xn",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.9904,
+          21.783
+        ]
+      },
+      "properties": {
+        "Place": "Mariana Islands region",
+        "Magnitude": 5,
+        "Depth (km)": 150.12,
+        "UTC": "2026-12-13 01:15",
+        "USGS": "us7000u5xh",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.6009,
+          -21.1518
+        ]
+      },
+      "properties": {
+        "Place": "36 km WNW of Ollagüe, Chile",
+        "Magnitude": 4.5,
+        "Depth (km)": 138.38,
+        "UTC": "2026-12-13 00:32",
+        "USGS": "us7000u5x9",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179.7949,
+          -25.3125
+        ]
+      },
+      "properties": {
+        "Place": "south of the Fiji Islands",
+        "Magnitude": 5.3,
+        "Depth (km)": 513.85,
+        "UTC": "2026-12-12 21:52",
+        "USGS": "us7000u5ws",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.5318,
+          52.339
+        ]
+      },
+      "properties": {
+        "Place": "131 km WSW of Nikolski, Alaska",
+        "Magnitude": 4.8,
+        "Depth (km)": 48.68,
+        "UTC": "2026-12-12 21:22",
+        "USGS": "us7000u5wn",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          155.1248,
+          -6.4178
+        ]
+      },
+      "properties": {
+        "Place": "41 km WSW of Panguna, Papua New Guinea",
+        "Magnitude": 4.9,
+        "Depth (km)": 124.72,
+        "UTC": "2026-12-12 20:37",
+        "USGS": "us7000u5wj",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.6842,
+          -1.1657
+        ]
+      },
+      "properties": {
+        "Place": "268 km NW of Abepura, Indonesia",
+        "Magnitude": 4.5,
+        "Depth (km)": 10,
+        "UTC": "2026-12-12 19:38",
+        "USGS": "us7000u5wd",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.8204,
+          43.318
+        ]
+      },
+      "properties": {
+        "Place": "54 km S of Shikotan, Russia",
+        "Magnitude": 4.6,
+        "Depth (km)": 51.44,
+        "UTC": "2026-12-12 16:57",
+        "USGS": "us7000u5vw",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.7497,
+          -59.016
+        ]
+      },
+      "properties": {
+        "Place": "west of Macquarie Island",
+        "Magnitude": 4.5,
+        "Depth (km)": 10,
+        "UTC": "2026-12-12 16:47",
+        "USGS": "us7000u5wg",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.96,
+          -6.9536
+        ]
+      },
+      "properties": {
+        "Place": "173 km N of Lospalos, Timor Leste",
+        "Magnitude": 4.5,
+        "Depth (km)": 388.99,
+        "UTC": "2026-12-12 16:16",
+        "USGS": "us7000u5vq",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -176.2355,
+          -19.6296
+        ]
+      },
+      "properties": {
+        "Place": "196 km NNW of Houma, Tonga",
+        "Magnitude": 4.9,
+        "Depth (km)": 272.08,
+        "UTC": "2026-12-12 15:35",
+        "USGS": "us7000u5vj",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -31.2237,
+          58.9085
+        ]
+      },
+      "properties": {
+        "Place": "Reykjanes Ridge",
+        "Magnitude": 4.8,
+        "Depth (km)": 10,
+        "UTC": "2026-12-12 14:02",
+        "USGS": "us7000u5v3",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -30.8914,
+          58.8612
+        ]
+      },
+      "properties": {
+        "Place": "Reykjanes Ridge",
+        "Magnitude": 4.8,
+        "Depth (km)": 10,
+        "UTC": "2026-12-12 13:44",
+        "USGS": "us7000u5uz",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -30.9467,
+          58.9597
+        ]
+      },
+      "properties": {
+        "Place": "Reykjanes Ridge",
+        "Magnitude": 5.1,
+        "Depth (km)": 10,
+        "UTC": "2026-12-12 13:09",
+        "USGS": "us7000u5ur",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.5693,
+          2.803
+        ]
+      },
+      "properties": {
+        "Place": "199 km NW of Tobelo, Indonesia",
+        "Magnitude": 5.4,
+        "Depth (km)": 51.34,
+        "UTC": "2026-12-12 11:20",
+        "USGS": "us7000u5ua",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.4425,
+          -10.8544
+        ]
+      },
+      "properties": {
+        "Place": "129 km ENE of Mocímboa, Mozambique",
+        "Magnitude": 5.2,
+        "Depth (km)": 10,
+        "UTC": "2026-12-12 11:17",
+        "USGS": "us7000u5u9",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.4989,
+          5.5154
+        ]
+      },
+      "properties": {
+        "Place": "12 km ESE of Bukid, Philippines",
+        "Magnitude": 4.9,
+        "Depth (km)": 207.32,
+        "UTC": "2026-12-12 09:27",
+        "USGS": "us7000u5u2",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.7187,
+          2.7082
+        ]
+      },
+      "properties": {
+        "Place": "179 km NW of Tobelo, Indonesia",
+        "Magnitude": 4.6,
+        "Depth (km)": 46.58,
+        "UTC": "2026-12-12 08:17",
+        "USGS": "us7000u5tm",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.057,
+          15.835
+        ]
+      },
+      "properties": {
+        "Place": "29 km SW of San Luqueño, Mexico",
+        "Magnitude": 4.8,
+        "Depth (km)": 81.95,
+        "UTC": "2026-12-12 07:59",
+        "USGS": "us7000u5th",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.3624,
+          39.5336
+        ]
+      },
+      "properties": {
+        "Place": "16 km NE of Severo-Vostotchnyi Bank, Azerbaijan",
+        "Magnitude": 4.7,
+        "Depth (km)": 38.48,
+        "UTC": "2026-12-12 07:01",
+        "USGS": "us7000u5ta",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.9608,
+          -9.706
+        ]
+      },
+      "properties": {
+        "Place": "247 km SSW of Cilacap, Indonesia",
+        "Magnitude": 4.6,
+        "Depth (km)": 10,
+        "UTC": "2026-12-12 03:25",
+        "USGS": "us7000u5sj",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.7571,
+          2.7403
+        ]
+      },
+      "properties": {
+        "Place": "178 km NW of Tobelo, Indonesia",
+        "Magnitude": 5,
+        "Depth (km)": 35,
+        "UTC": "2026-12-12 01:20",
+        "USGS": "us7000u5s0",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          66.5211,
+          -20.1383
+        ]
+      },
+      "properties": {
+        "Place": "Mauritius - Reunion region",
+        "Magnitude": 4.8,
+        "Depth (km)": 10,
+        "UTC": "2026-12-12 00:38",
+        "USGS": "us7000u5wl",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          169.231,
+          -20.8535
+        ]
+      },
+      "properties": {
+        "Place": "145 km S of Isangel, Vanuatu",
+        "Magnitude": 4.7,
+        "Depth (km)": 35,
+        "UTC": "2026-12-11 19:02",
+        "USGS": "us7000u5p8",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.8271,
+          4.3731
+        ]
+      },
+      "properties": {
+        "Place": "120 km SSE of Sarangani, Philippines",
+        "Magnitude": 4.9,
+        "Depth (km)": 88.83,
+        "UTC": "2026-12-11 16:24",
+        "USGS": "us7000u5m4",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.1856,
+          37.2411
+        ]
+      },
+      "properties": {
+        "Place": "104 km E of Tomioka, Japan",
+        "Magnitude": 5,
+        "Depth (km)": 29.63,
+        "UTC": "2026-12-11 15:53",
+        "USGS": "us7000u5ly",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.6071,
+          -19.1848
+        ]
+      },
+      "properties": {
+        "Place": "93 km WSW of Challapata, Bolivia",
+        "Magnitude": 4.6,
+        "Depth (km)": 208.34,
+        "UTC": "2026-12-11 14:39",
+        "USGS": "us7000u5ln",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179.0152,
+          -23.1421
+        ]
+      },
+      "properties": {
+        "Place": "south of the Fiji Islands",
+        "Magnitude": 4.5,
+        "Depth (km)": 557.58,
+        "UTC": "2026-12-11 13:38",
+        "USGS": "us7000u5lj",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179.9356,
+          51.6345
+        ]
+      },
+      "properties": {
+        "Place": "238 km W of Adak, Alaska",
+        "Magnitude": 5.1,
+        "Depth (km)": 10,
+        "UTC": "2026-12-11 13:20",
+        "USGS": "us7000u5lg",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.998,
+          41.6642
+        ]
+      },
+      "properties": {
+        "Place": "77 km ENE of Mutsu, Japan",
+        "Magnitude": 5,
+        "Depth (km)": 88.95,
+        "UTC": "2026-12-11 12:58",
+        "USGS": "us7000u5ld",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.0541,
+          38.4865
+        ]
+      },
+      "properties": {
+        "Place": "53 km E of Onagawa Chō, Japan",
+        "Magnitude": 4.8,
+        "Depth (km)": 55.52,
+        "UTC": "2026-12-11 07:40",
+        "USGS": "us7000u5k4",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.5294,
+          28.4659
+        ]
+      },
+      "properties": {
+        "Place": "16 km ESE of Shi Yomi, India",
+        "Magnitude": 4.8,
+        "Depth (km)": 10,
+        "UTC": "2026-12-11 05:46",
+        "USGS": "us7000u5je",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.4,
+          65.228
+        ]
+      },
+      "properties": {
+        "Place": "8 km NNW of Minto, Alaska",
+        "Magnitude": 5.2,
+        "Depth (km)": 5,
+        "UTC": "2026-12-11 05:00",
+        "USGS": "aka2026yltogv",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179.3795,
+          -23.8559
+        ]
+      },
+      "properties": {
+        "Place": "south of the Fiji Islands",
+        "Magnitude": 4.6,
+        "Depth (km)": 601.71,
+        "UTC": "2026-12-11 03:11",
+        "USGS": "us7000u5im",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          155.3498,
+          -7.0379
+        ]
+      },
+      "properties": {
+        "Place": "81 km S of Panguna, Papua New Guinea",
+        "Magnitude": 5,
+        "Depth (km)": 35,
+        "UTC": "2026-12-11 02:17",
+        "USGS": "us7000u5ic",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.2088,
+          46.2334
+        ]
+      },
+      "properties": {
+        "Place": "Kuril Islands",
+        "Magnitude": 4.5,
+        "Depth (km)": 10,
+        "UTC": "2026-12-11 01:44",
+        "USGS": "us7000u5i7",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.6947,
+          10.6966
+        ]
+      },
+      "properties": {
+        "Place": "19 km ENE of Caraballeda, Venezuela",
+        "Magnitude": 4.6,
+        "Depth (km)": 10,
+        "UTC": "2026-12-10 21:21",
+        "USGS": "us6000uhkr",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.4206,
+          33.8244
+        ]
+      },
+      "properties": {
+        "Place": "296 km S of Aqqan, China",
+        "Magnitude": 4.7,
+        "Depth (km)": 10,
+        "UTC": "2026-12-10 18:01",
+        "USGS": "us6000uhj2",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.6829,
+          -24.0022
+        ]
+      },
+      "properties": {
+        "Place": "44 km WNW of San Antonio de los Cobres, Argentina",
+        "Magnitude": 4.7,
+        "Depth (km)": 192.3,
+        "UTC": "2026-12-10 16:56",
+        "USGS": "us6000uhhs",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.2902,
+          -7.9559
+        ]
+      },
+      "properties": {
+        "Place": "Pulau Pulau Tanimbar, Indonesia",
+        "Magnitude": 5.1,
+        "Depth (km)": 10,
+        "UTC": "2026-12-10 16:22",
+        "USGS": "us6000uhhj",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.5909,
+          -3.3682
+        ]
+      },
+      "properties": {
+        "Place": "110 km E of Gualaquiza, Ecuador",
+        "Magnitude": 4.9,
+        "Depth (km)": 10,
+        "UTC": "2026-12-10 13:16",
+        "USGS": "us6000uhgr",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -178.0828,
+          -18.8971
+        ]
+      },
+      "properties": {
+        "Place": "289 km ESE of Levuka, Fiji",
+        "Magnitude": 4.5,
+        "Depth (km)": 504.96,
+        "UTC": "2026-12-10 11:04",
+        "USGS": "us6000uhgd",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.5344,
+          51.5729
+        ]
+      },
+      "properties": {
+        "Place": "269 km ESE of Attu Station, Alaska",
+        "Magnitude": 4.9,
+        "Depth (km)": 10,
+        "UTC": "2026-12-10 07:39",
+        "USGS": "us6000uhf7",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          165.3717,
+          -13.8232
+        ]
+      },
+      "properties": {
+        "Place": "227 km NW of Port-Olry, Vanuatu",
+        "Magnitude": 4.9,
+        "Depth (km)": 10,
+        "UTC": "2026-12-10 05:09",
+        "USGS": "us6000uhet",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -174.8281,
+          -15.4948
+        ]
+      },
+      "properties": {
+        "Place": "121 km WNW of Hihifo, Tonga",
+        "Magnitude": 5.1,
+        "Depth (km)": 273.04,
+        "UTC": "2026-12-10 02:07",
+        "USGS": "us6000uhe5",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7425,
+          35.4048
+        ]
+      },
+      "properties": {
+        "Place": "12 km SE of Kíssamos, Greece",
+        "Magnitude": 4.5,
+        "Depth (km)": 10,
+        "UTC": "2026-12-10 00:17",
+        "USGS": "us6000uhdn",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -177.4924,
+          -30.1991
+        ]
+      },
+      "properties": {
+        "Place": "Kermadec Islands, New Zealand",
+        "Magnitude": 5,
+        "Depth (km)": 10,
+        "UTC": "2026-12-09 23:45",
+        "USGS": "us6000uhdh",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.9126,
+          4.995
+        ]
+      },
+      "properties": {
+        "Place": "60 km W of Pizarro, Colombia",
+        "Magnitude": 4.5,
+        "Depth (km)": 10,
+        "UTC": "2026-12-09 22:28",
+        "USGS": "us6000uhd0",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.0895,
+          -5.825
+        ]
+      },
+      "properties": {
+        "Place": "30 km S of Kimbe, Papua New Guinea",
+        "Magnitude": 5.1,
+        "Depth (km)": 99.08,
+        "UTC": "2026-12-09 21:41",
+        "USGS": "us6000uhct",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          167.0577,
+          -16.7422
+        ]
+      },
+      "properties": {
+        "Place": "80 km SSW of Lakatoro, Vanuatu",
+        "Magnitude": 4.6,
+        "Depth (km)": 10,
+        "UTC": "2026-12-09 20:21",
+        "USGS": "us6000uhc0",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.4983,
+          -8.5909
+        ]
+      },
+      "properties": {
+        "Place": "61 km SSW of Trenggalek, Indonesia",
+        "Magnitude": 5,
+        "Depth (km)": 64.45,
+        "UTC": "2026-12-09 18:01",
+        "USGS": "us6000uhb3",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.0245,
+          51.4695
+        ]
+      },
+      "properties": {
+        "Place": "Rat Islands, Aleutian Islands, Alaska",
+        "Magnitude": 4.6,
+        "Depth (km)": 17.0,
+        "UTC": "2026-12-09 17:56",
+        "USGS": "us6000uhb2",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          95.0957,
+          25.2015
+        ]
+      },
+      "properties": {
+        "Place": "79 km SE of Phek, India",
+        "Magnitude": 4.6,
+        "Depth (km)": 106.58,
+        "UTC": "2026-12-09 17:32",
+        "USGS": "us6000uhau",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          171.0758,
+          -22.3683
+        ]
+      },
+      "properties": {
+        "Place": "southeast of the Loyalty Islands",
+        "Magnitude": 4.5,
+        "Depth (km)": 86.87,
+        "UTC": "2026-12-09 16:47",
+        "USGS": "us6000uhaa",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.199,
+          -31.2547
+        ]
+      },
+      "properties": {
+        "Place": "22 km ENE of Calingasta, Argentina",
+        "Magnitude": 4.5,
+        "Depth (km)": 117.51,
+        "UTC": "2026-12-09 16:07",
+        "USGS": "us6000uh99",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.7123,
+          -48.8764
+        ]
+      },
+      "properties": {
+        "Place": "western Indian-Antarctic Ridge",
+        "Magnitude": 5.9,
+        "Depth (km)": 10,
+        "UTC": "2026-12-09 14:49",
+        "USGS": "us6000uh7x",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179.93,
+          -25.3327
+        ]
+      },
+      "properties": {
+        "Place": "south of the Fiji Islands",
+        "Magnitude": 4.5,
+        "Depth (km)": 510.01,
+        "UTC": "2026-12-09 14:26",
+        "USGS": "us6000uh9k",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.5226,
+          -6.3793
+        ]
+      },
+      "properties": {
+        "Place": "133 km SW of Bandar Lampung, Indonesia",
+        "Magnitude": 4.5,
+        "Depth (km)": 38.14,
+        "UTC": "2026-12-09 12:03",
+        "USGS": "us6000uh7f",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.3141,
+          38.4422
+        ]
+      },
+      "properties": {
+        "Place": "121 km ENE of Murghob, Tajikistan",
+        "Magnitude": 4.5,
+        "Depth (km)": 144.99,
+        "UTC": "2026-12-09 11:10",
+        "USGS": "us6000uh78",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9091,
+          3.8238
+        ]
+      },
+      "properties": {
+        "Place": "268 km SSE of Tabiauan, Philippines",
+        "Magnitude": 5.3,
+        "Depth (km)": 544.1,
+        "UTC": "2026-12-09 11:07",
+        "USGS": "us6000uh77",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.4254,
+          -6.0713
+        ]
+      },
+      "properties": {
+        "Place": "154 km WSW of Tual, Indonesia",
+        "Magnitude": 4.6,
+        "Depth (km)": 35,
+        "UTC": "2026-12-09 09:54",
+        "USGS": "us6000uh70",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.9016,
+          -6.9292
+        ]
+      },
+      "properties": {
+        "Place": "25 km SSW of Lae, Papua New Guinea",
+        "Magnitude": 5.1,
+        "Depth (km)": 24.33,
+        "UTC": "2026-12-09 09:08",
+        "USGS": "us6000uh6v",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.6033,
+          50.3629
+        ]
+      },
+      "properties": {
+        "Place": "11 km E of Mugur-Aksy, Russia",
+        "Magnitude": 4.5,
+        "Depth (km)": 10,
+        "UTC": "2026-12-09 07:08",
+        "USGS": "us6000uh6e",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -62.3746,
+          10.954
+        ]
+      },
+      "properties": {
+        "Place": "42 km NNW of Güiria, Venezuela",
+        "Magnitude": 4.6,
+        "Depth (km)": 108.5,
+        "UTC": "2026-12-09 04:04",
+        "USGS": "us6000uh5u",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.4513,
+          51.4854
+        ]
+      },
+      "properties": {
+        "Place": "269 km SE of Attu Station, Alaska",
+        "Magnitude": 5.1,
+        "Depth (km)": 10,
+        "UTC": "2026-12-08 22:13",
+        "USGS": "us6000uh2w",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.659,
+          -2.7085
+        ]
+      },
+      "properties": {
+        "Place": "Carlsberg Ridge",
+        "Magnitude": 4.7,
+        "Depth (km)": 10,
+        "UTC": "2026-12-08 20:51",
+        "USGS": "us6000uh2x",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.6372,
+          0.0628
+        ]
+      },
+      "properties": {
+        "Place": "82 km SE of Gorontalo, Indonesia",
+        "Magnitude": 4.6,
+        "Depth (km)": 159.5,
+        "UTC": "2026-12-08 20:10",
+        "USGS": "us6000uh1e",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          155.95,
+          49.342
+        ]
+      },
+      "properties": {
+        "Place": "148 km S of Severo-Kuril’sk, Russia",
+        "Magnitude": 4.5,
+        "Depth (km)": 51.08,
+        "UTC": "2026-12-08 14:06",
+        "USGS": "us6000ugz7",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.2931,
+          -20.7143
+        ]
+      },
+      "properties": {
+        "Place": "11 km SW of Camargo, Bolivia",
+        "Magnitude": 4.5,
+        "Depth (km)": 325.13,
+        "UTC": "2026-12-08 11:59",
+        "USGS": "us6000ugyx",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.2933,
+          38.2558
+        ]
+      },
+      "properties": {
+        "Place": "17 km S of Neochórion, Greece",
+        "Magnitude": 4.6,
+        "Depth (km)": 10,
+        "UTC": "2026-12-08 11:07",
+        "USGS": "us6000ugyu",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.1716,
+          -7.4437
+        ]
+      },
+      "properties": {
+        "Place": "175 km NE of Lospalos, Timor Leste",
+        "Magnitude": 4.9,
+        "Depth (km)": 138.3,
+        "UTC": "2026-12-08 05:55",
+        "USGS": "us6000ugxw",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.7435,
+          -5.2975
+        ]
+      },
+      "properties": {
+        "Place": "120 km SSW of Kokopo, Papua New Guinea",
+        "Magnitude": 5,
+        "Depth (km)": 57.43,
+        "UTC": "2026-12-08 05:12",
+        "USGS": "us6000ugxt",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -173.5004,
+          -16.6883
+        ]
+      },
+      "properties": {
+        "Place": "87 km SSE of Hihifo, Tonga",
+        "Magnitude": 4.7,
+        "Depth (km)": 10,
+        "UTC": "2026-12-08 05:06",
+        "USGS": "us6000ugxs",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          166.98,
+          -12.398
+        ]
+      },
+      "properties": {
+        "Place": "174 km NNW of Sola, Vanuatu",
+        "Magnitude": 4.9,
+        "Depth (km)": 208.9,
+        "UTC": "2026-12-08 04:18",
+        "USGS": "us6000ugxm",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -172.6446,
+          -17.1496
+        ]
+      },
+      "properties": {
+        "Place": "180 km SE of Hihifo, Tonga",
+        "Magnitude": 5,
+        "Depth (km)": 10,
+        "UTC": "2026-12-08 01:28",
+        "USGS": "us6000ugx6",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7154,
+          -8.3377
+        ]
+      },
+      "properties": {
+        "Place": "18 km NNE of Labuan Lombok, Indonesia",
+        "Magnitude": 5,
+        "Depth (km)": 10,
+        "UTC": "2026-12-08 01:03",
+        "USGS": "us6000ugww",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.0584,
+          13.0304
+        ]
+      },
+      "properties": {
+        "Place": "122 km NNE of Caluula, Somalia",
+        "Magnitude": 4.7,
+        "Depth (km)": 10,
+        "UTC": "2026-12-07 15:23",
+        "USGS": "us6000ugpu",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.2537,
+          12.8917
+        ]
+      },
+      "properties": {
+        "Place": "114 km N of Bereeda, Somalia",
+        "Magnitude": 4.5,
+        "Depth (km)": 10,
+        "UTC": "2026-12-07 14:34",
+        "USGS": "us6000ugi5",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.0993,
+          13.0959
+        ]
+      },
+      "properties": {
+        "Place": "130 km NNE of Caluula, Somalia",
+        "Magnitude": 4.5,
+        "Depth (km)": 10,
+        "UTC": "2026-12-07 14:16",
+        "USGS": "us6000ugd1",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.8516,
+          -25.8565
+        ]
+      },
+      "properties": {
+        "Place": "133 km ENE of Diego de Almagro, Chile",
+        "Magnitude": 5,
+        "Depth (km)": 106.65,
+        "UTC": "2026-12-07 13:12",
+        "USGS": "us6000ug9m",
+        "marker-color": "#e66a29",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.4695,
+          7.0431
+        ]
+      },
+      "properties": {
+        "Place": "2 km ESE of Tarragona, Philippines",
+        "Magnitude": 4.6,
+        "Depth (km)": 146.96,
+        "UTC": "2026-12-07 12:22",
+        "USGS": "us6000ug9i",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.5922,
+          -5.6296
+        ]
+      },
+      "properties": {
+        "Place": "100 km ESE of Madang, Papua New Guinea",
+        "Magnitude": 4.8,
+        "Depth (km)": 104.28,
+        "UTC": "2026-12-07 12:14",
+        "USGS": "us6000ug9g",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          165.8025,
+          -13.9821
+        ]
+      },
+      "properties": {
+        "Place": "180 km NW of Port-Olry, Vanuatu",
+        "Magnitude": 4.9,
+        "Depth (km)": 10,
+        "UTC": "2026-12-07 11:08",
+        "USGS": "us6000ug9d",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.5418,
+          -22.1442
+        ]
+      },
+      "properties": {
+        "Place": "52 km NE of Calama, Chile",
+        "Magnitude": 4.5,
+        "Depth (km)": 114.87,
+        "UTC": "2026-12-07 11:01",
+        "USGS": "us6000ug99",
+        "marker-color": "#218c86",
+        "marker-size": "small"
+      }
+    }
+  ]
+}

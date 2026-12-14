@@ -1,0 +1,31 @@
+[project]
+name="earth-services"
+version="0.1.0"
+requires-python=">=3.12,<3.15"
+dependencies=[
+    "fastapi>=0.120",
+    "uvicorn[standard]",
+    "sqlalchemy>=2",
+    "alembic",
+    "psycopg[binary]",
+    "httpx",
+    "pillow",
+    "numpy",
+    "rasterio>=1.4.4",
+    "shapely",
+    "pytest",
+    "ruff",
+    "scipy",
+    "pyogrio",
+    "pandas",
+    "searoute>=1.6.2",
+]
+[tool.pytest.ini_options]
+pythonpath=["."]
+[tool.ruff]
+line-length=110
+
+[dependency-groups]
+dev = [
+    "playwright==1.58.0",
+]

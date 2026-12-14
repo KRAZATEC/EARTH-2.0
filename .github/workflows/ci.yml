@@ -1,0 +1,15 @@
+name: Earth checks
+on: [push, pull_request]
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: astral-sh/setup-uv@v6
+      - run: make setup
+      - run: uv run --directory services ruff check earth migrations tests
+      - run: uv run --directory services playwright install --with-deps chromium
+      - run: make migrate seed test

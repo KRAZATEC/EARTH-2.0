@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.jpg binary
+*.png binary
+*.tif binary
+catalog/usgs.json -text
+docs/media/*.svg linguist-generated=true
+docs/maps/*.geojson linguist-generated=true

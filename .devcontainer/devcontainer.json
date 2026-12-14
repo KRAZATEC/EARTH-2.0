@@ -1,0 +1,11 @@
+{
+  "name": "EARTH 2.0",
+  "build": { "dockerfile": "Dockerfile" },
+  "remoteUser": "node",
+  "postCreateCommand": "uv sync --directory services --python 3.13 --frozen && npm ci --prefix apps/web && npm run build --prefix apps/web",
+  "waitFor": "postCreateCommand",
+  "forwardPorts": [8210],
+  "portsAttributes": {
+    "8210": { "label": "EARTH 2.0", "onAutoForward": "notify" }
+  }
+}

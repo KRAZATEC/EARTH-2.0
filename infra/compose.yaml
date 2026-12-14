@@ -1,0 +1,45 @@
+services:
+  db:
+    image: postgis/postgis:16-3.5
+    environment:
+      POSTGRES_DB: earth
+      POSTGRES_USER: earth
+      POSTGRES_PASSWORD: earth_local
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U earth"]
+      interval: 5s
+      retries: 12
+    ports: ["127.0.0.1:5438:5432"]
+    volumes: ["pg:/var/lib/postgresql/data"]
+  storage:
+    image: minio/minio:RELEASE.2025-09-07T16-13-09Z
+    command: server /data
+    ports: ["127.0.0.1:9010:9000"]
+    volumes: ["objects:/data"]
+  app:
+    profiles: [pilot]
+    build:
+      context: ..
+      dockerfile: infra/Dockerfile
+    environment:
+      DATABASE_URL: postgresql+psycopg://earth:earth_local@db/earth
+    depends_on:
+      db:
+        condition: service_healthy
+    ports: ["127.0.0.1:8210:8210"]
+  refresh:
+    profiles: [scheduled]
+    build:
+      context: ..
+      dockerfile: infra/Dockerfile
+    environment:
+      DATABASE_URL: postgresql+psycopg://earth:earth_local@db/earth
+    depends_on:
+      db:
+        condition: service_healthy
+    command: ["python", "-m", "earth.ingest", "schedule"]
+    volumes: ["archive:/opt/earth/raw"]
+volumes:
+  pg:
+  objects:
+  archive:

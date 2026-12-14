@@ -1,0 +1,19 @@
+# Data and methods
+
+The bundled edition was assembled on 14 December 2026. See the [source register](../catalog/sources.json), [input checksums and retrieval times](../catalog/inputs.json) and [unmapped codes](../catalog/unmatched.json). Keep raw downloads private. Review each provider's terms, permitted redistribution and citations before a public release.
+
+| Layer | Input and interpretation |
+| --- | --- |
+| Basemap | [NASA Earth Observatory Blue Marble](https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography-bathymetry/), August 2004, 5400 × 2700, Reto Stöckli, NASA GSFC. |
+| Places | [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) public domain Admin 0, 1:50m v5.1.1. Simplified de facto boundaries. Disputed areas may differ from official claims. The country file records ISO or administrative IDs and World Bank codes. |
+| Indicators | [World Bank WDI](https://datatopics.worldbank.org/world-development-indicators/) population SP.POP.TOTL, GDP NY.GDP.MKTP.CD in current US dollars and life expectancy SP.DYN.LE00.IN in years. Each indicator keeps its own year. Missing observations display a dash. [Dataset terms](https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets). |
+| Earthquakes | [USGS M4.5+ GeoJSON](https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php). Depth in km. Observation and revision instants are distinct. Windows are UTC, start inclusive and end exclusive. |
+| Additional hazards | [NASA EONET v3](https://eonet.gsfc.nasa.gov/docs/v3), up to 300 storms or fires from the requested 30 days. Only dated point geometries are used. The map takes the latest point in the event window before filtering by location. This fixed sample can be empty in later windows. |
+| Population | [WorldPop Global1](https://hub.worldpop.org/Global1_2000-2020), University of Southampton, Indonesia 2020 UN-adjusted density, 30 arc-seconds. Overviews weight valid densities by spherical cell area. Zero is grey. Missing values are transparent. |
+| Climate | [NASA GISS GISTEMP v4](https://data.giss.nasa.gov/gistemp/), GHCNv4 and ERSSTv5 1200 km analysis. 2° grid relative to 1951–1980. Each period averages 360 months. Incomplete cells are masked. |
+| Water | Source: EC JRC/Google. [Global Surface Water](https://global-surface-water.appspot.com/download) v1.4 occurrence change intensity, 114–115.5°E and 2–3.5°S. The downloadable TIFF stores normalized change as 0–200 with offset 100. Values above 200 are masked. Negative means loss and positive means gain. This index differs from absolute percentage-point change. See [Pekel et al., Nature 540, 418–422 (2016)](https://doi.org/10.1038/nature20584). |
+| Conflicts | [UCDP/PRIO Armed Conflict Dataset v25.1](https://ucdp.uu.se/downloads/), 2019–2024. Type 2 only, primary government parties on sides A and B. Excludes secondary supporters and internationalised internal conflicts. Worldwide totals deduplicate conflict IDs per year. |
+| Trade | [UN Comtrade](https://comtradeplus.un.org/) merchandise exports, 2020, HS total, current US dollars. Indonesia, Japan, Brazil and India only. Up to ten mapped partners per reporter excluding aggregate and unmatched codes. This source differs from OECD balanced trade. |
+| Routes | [SeaRoute Python 1.6.2](https://pypi.org/project/searoute/) for three illustrative port pairs. No exports are allocated to these paths. They are unsuitable for navigation. Historical AIS density is unavailable. |
+
+For a new edition, run scripts/fetch.py, scripts/extra.py and scripts/prepare.py in order from the root of a separate checkout with an empty raw directory and the project's Python environment. Check the release dates, masks, pixels, indicators and unmatched codes before replacing an edition. The preparation script requires complete single-page World Bank responses.
