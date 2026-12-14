@@ -8,6 +8,7 @@ from xml.etree import ElementTree
 
 import numpy as np
 import shapely
+from regional_map import render
 
 ROOT = Path(__file__).resolve().parents[1]
 MAPS = ROOT / "docs/maps"
@@ -138,21 +139,39 @@ def main():
     MEDIA.mkdir(parents=True, exist_ok=True)
     points = list(quake_points())
     local = list(regional(points))
-    for name, items in [("earthquakes", points), ("routes", sea_routes())]:
+    for name, items in [
+        ("earthquakes", points),
+        ("indonesia", local),
+        ("routes", sea_routes()),
+    ]:
         (MAPS / f"{name}.geojson").write_text(
             json.dumps(collection(items), indent=2, ensure_ascii=False) + "\n",
             encoding="utf8",
         )
     (MEDIA / "earth.svg").write_text(banner(local), encoding="utf8")
+    render(local, load("boundaries"), MEDIA / "indonesia.png")
     path = ROOT / "README.md"
-    before, marker, tail = path.read_text(encoding="utf8").partition("```geojson\n")
-    if marker:
-        _, close, after = tail.partition("\n```")
-        assert close
-        inline = json.dumps(
-            collection(local), ensure_ascii=False, separators=(",", ":")
-        ).replace('},{"type":"Feature"', '},\n{"type":"Feature"')
-        path.write_text(before + marker + inline + close + after, encoding="utf8")
+    before, start, tail = path.read_text(encoding="utf8").partition(
+        "<!-- regional-events -->"
+    )
+    _, end, after = tail.partition("<!-- /regional-events -->")
+    if not start or not end:
+        raise ValueError("README is missing the regional event table markers")
+    rows = [
+        "| Map | Location · USGS | Magnitude | Depth (km) | Date and time (UTC) |",
+        "| ---: | --- | ---: | ---: | --- |",
+    ]
+    for number, event in enumerate(local, 1):
+        props = event["properties"]
+        url = "https://earthquake.usgs.gov/earthquakes/eventpage/" + props["USGS"]
+        rows.append(
+            f"| {number} | [{props['Place']}]({url}) | {props['Magnitude']:.1f} "
+            f"| {props['Depth (km)']:.1f} | {props['UTC']} |"
+        )
+    path.write_text(
+        before + start + "\n\n" + "\n".join(rows) + "\n\n" + end + after,
+        encoding="utf8",
+    )
 
 
 if __name__ == "__main__":

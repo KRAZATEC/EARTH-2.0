@@ -33,40 +33,51 @@ Drag to rotate and pinch to zoom. Tap **Layers** to change the map, or tap the c
 
 ## Explore the map
 
-**Try it here on GitHub.** Zoom into the islands, then select a marker to inspect its magnitude, depth and UTC time. Orange marks M5.0 and above. Teal marks M4.5–4.9.
+**19 earthquakes near Indonesia** · Seven days ending 14 December 2026 at 09:14 UTC
 
-```geojson
-{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[128.169,-6.5506]},"properties":{"Place":"253 km NNE of Lospalos, Timor Leste","Magnitude":4.5,"Depth (km)":304.53,"UTC":"2026-12-13 13:06","USGS":"us7000u60h","marker-color":"#218c86","marker-size":"small"}},
-{"type":"Feature","geometry":{"type":"Point","coordinates":[129.1467,-4.0636]},"properties":{"Place":"83 km SSE of Amahai, Indonesia","Magnitude":4.5,"Depth (km)":115.3,"UTC":"2026-12-13 06:06","USGS":"us7000u5yi","marker-color":"#218c86","marker-size":"small"}},
-{"type":"Feature","geometry":{"type":"Point","coordinates":[138.6842,-1.1657]},"properties":{"Place":"268 km NW of Abepura, Indonesia","Magnitude":4.5,"Depth (km)":10,"UTC":"2026-12-12 19:38","USGS":"us7000u5wd","marker-color":"#218c86","marker-size":"small"}},
-{"type":"Feature","geometry":{"type":"Point","coordinates":[126.96,-6.9536]},"properties":{"Place":"173 km N of Lospalos, Timor Leste","Magnitude":4.5,"Depth (km)":388.99,"UTC":"2026-12-12 16:16","USGS":"us7000u5vq","marker-color":"#218c86","marker-size":"small"}},
-{"type":"Feature","geometry":{"type":"Point","coordinates":[126.5693,2.803]},"properties":{"Place":"199 km NW of Tobelo, Indonesia","Magnitude":5.4,"Depth (km)":51.34,"UTC":"2026-12-12 11:20","USGS":"us7000u5ua","marker-color":"#e66a29","marker-size":"small"}},
-{"type":"Feature","geometry":{"type":"Point","coordinates":[125.4989,5.5154]},"properties":{"Place":"12 km ESE of Bukid, Philippines","Magnitude":4.9,"Depth (km)":207.32,"UTC":"2026-12-12 09:27","USGS":"us7000u5u2","marker-color":"#218c86","marker-size":"small"}},
-{"type":"Feature","geometry":{"type":"Point","coordinates":[126.7187,2.7082]},"properties":{"Place":"179 km NW of Tobelo, Indonesia","Magnitude":4.6,"Depth (km)":46.58,"UTC":"2026-12-12 08:17","USGS":"us7000u5tm","marker-color":"#218c86","marker-size":"small"}},
-{"type":"Feature","geometry":{"type":"Point","coordinates":[107.9608,-9.706]},"properties":{"Place":"247 km SSW of Cilacap, Indonesia","Magnitude":4.6,"Depth (km)":10,"UTC":"2026-12-12 03:25","USGS":"us7000u5sj","marker-color":"#218c86","marker-size":"small"}},
-{"type":"Feature","geometry":{"type":"Point","coordinates":[126.7571,2.7403]},"properties":{"Place":"178 km NW of Tobelo, Indonesia","Magnitude":5,"Depth (km)":35,"UTC":"2026-12-12 01:20","USGS":"us7000u5s0","marker-color":"#e66a29","marker-size":"small"}},
-{"type":"Feature","geometry":{"type":"Point","coordinates":[125.8271,4.3731]},"properties":{"Place":"120 km SSE of Sarangani, Philippines","Magnitude":4.9,"Depth (km)":88.83,"UTC":"2026-12-11 16:24","USGS":"us7000u5m4","marker-color":"#218c86","marker-size":"small"}},
-{"type":"Feature","geometry":{"type":"Point","coordinates":[130.2902,-7.9559]},"properties":{"Place":"Pulau Pulau Tanimbar, Indonesia","Magnitude":5.1,"Depth (km)":10,"UTC":"2026-12-10 16:22","USGS":"us6000uhhj","marker-color":"#e66a29","marker-size":"small"}},
-{"type":"Feature","geometry":{"type":"Point","coordinates":[111.4983,-8.5909]},"properties":{"Place":"61 km SSW of Trenggalek, Indonesia","Magnitude":5,"Depth (km)":64.45,"UTC":"2026-12-09 18:01","USGS":"us6000uhb3","marker-color":"#e66a29","marker-size":"small"}},
-{"type":"Feature","geometry":{"type":"Point","coordinates":[104.5226,-6.3793]},"properties":{"Place":"133 km SW of Bandar Lampung, Indonesia","Magnitude":4.5,"Depth (km)":38.14,"UTC":"2026-12-09 12:03","USGS":"us6000uh7f","marker-color":"#218c86","marker-size":"small"}},
-{"type":"Feature","geometry":{"type":"Point","coordinates":[122.9091,3.8238]},"properties":{"Place":"268 km SSE of Tabiauan, Philippines","Magnitude":5.3,"Depth (km)":544.1,"UTC":"2026-12-09 11:07","USGS":"us6000uh77","marker-color":"#e66a29","marker-size":"small"}},
-{"type":"Feature","geometry":{"type":"Point","coordinates":[131.4254,-6.0713]},"properties":{"Place":"154 km WSW of Tual, Indonesia","Magnitude":4.6,"Depth (km)":35,"UTC":"2026-12-09 09:54","USGS":"us6000uh70","marker-color":"#218c86","marker-size":"small"}},
-{"type":"Feature","geometry":{"type":"Point","coordinates":[123.6372,0.0628]},"properties":{"Place":"82 km SE of Gorontalo, Indonesia","Magnitude":4.6,"Depth (km)":159.5,"UTC":"2026-12-08 20:10","USGS":"us6000uh1e","marker-color":"#218c86","marker-size":"small"}},
-{"type":"Feature","geometry":{"type":"Point","coordinates":[128.1716,-7.4437]},"properties":{"Place":"175 km NE of Lospalos, Timor Leste","Magnitude":4.9,"Depth (km)":138.3,"UTC":"2026-12-08 05:55","USGS":"us6000ugxw","marker-color":"#218c86","marker-size":"small"}},
-{"type":"Feature","geometry":{"type":"Point","coordinates":[116.7154,-8.3377]},"properties":{"Place":"18 km NNE of Labuan Lombok, Indonesia","Magnitude":5,"Depth (km)":10,"UTC":"2026-12-08 01:03","USGS":"us6000ugww","marker-color":"#e66a29","marker-size":"small"}},
-{"type":"Feature","geometry":{"type":"Point","coordinates":[126.4695,7.0431]},"properties":{"Place":"2 km ESE of Tarragona, Philippines","Magnitude":4.6,"Depth (km)":146.96,"UTC":"2026-12-07 12:22","USGS":"us6000ug9i","marker-color":"#218c86","marker-size":"small"}}]}
-```
+[![Earthquakes in and around Indonesia. Teal circles mark M4.5–4.9 events and orange circles mark M5.0 and above. Lines connect the numbered labels to their epicentres.](docs/media/indonesia.png)](docs/media/indonesia.png)
 
-[Open all 105 epicentres](docs/maps/earthquakes.geojson) · [Explore three modelled shipping routes](docs/maps/routes.geojson) · [Inspect the source records](catalog/usgs.json)
+Select the map to enlarge it. Each numbered circle points to an epicentre. The area spans 95°–141° E and 12° S–8° N, including offshore events and neighbouring countries.
 
-This map shows **19 earthquakes** in the box 95°–141° E, 12° S–8° N over the seven days ending 14 December 2026 at 09:14 UTC. The box includes offshore events and neighbouring countries. The app can show more events as you zoom out.
+<details>
+<summary><b>Inspect all 19 earthquakes</b> · Select a location to open its USGS record</summary>
+
+<!-- regional-events -->
+
+| Map | Location · USGS | Magnitude | Depth (km) | Date and time (UTC) |
+| ---: | --- | ---: | ---: | --- |
+| 1 | [253 km NNE of Lospalos, Timor Leste](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u60h) | 4.5 | 304.5 | 2026-12-13 13:06 |
+| 2 | [83 km SSE of Amahai, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yi) | 4.5 | 115.3 | 2026-12-13 06:06 |
+| 3 | [268 km NW of Abepura, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wd) | 4.5 | 10.0 | 2026-12-12 19:38 |
+| 4 | [173 km N of Lospalos, Timor Leste](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vq) | 4.5 | 389.0 | 2026-12-12 16:16 |
+| 5 | [199 km NW of Tobelo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ua) | 5.4 | 51.3 | 2026-12-12 11:20 |
+| 6 | [12 km ESE of Bukid, Philippines](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u2) | 4.9 | 207.3 | 2026-12-12 09:27 |
+| 7 | [179 km NW of Tobelo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5tm) | 4.6 | 46.6 | 2026-12-12 08:17 |
+| 8 | [247 km SSW of Cilacap, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5sj) | 4.6 | 10.0 | 2026-12-12 03:25 |
+| 9 | [178 km NW of Tobelo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5s0) | 5.0 | 35.0 | 2026-12-12 01:20 |
+| 10 | [120 km SSE of Sarangani, Philippines](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5m4) | 4.9 | 88.8 | 2026-12-11 16:24 |
+| 11 | [Pulau Pulau Tanimbar, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhj) | 5.1 | 10.0 | 2026-12-10 16:22 |
+| 12 | [61 km SSW of Trenggalek, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhb3) | 5.0 | 64.5 | 2026-12-09 18:01 |
+| 13 | [133 km SW of Bandar Lampung, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7f) | 4.5 | 38.1 | 2026-12-09 12:03 |
+| 14 | [268 km SSE of Tabiauan, Philippines](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77) | 5.3 | 544.1 | 2026-12-09 11:07 |
+| 15 | [154 km WSW of Tual, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh70) | 4.6 | 35.0 | 2026-12-09 09:54 |
+| 16 | [82 km SE of Gorontalo, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh1e) | 4.6 | 159.5 | 2026-12-08 20:10 |
+| 17 | [175 km NE of Lospalos, Timor Leste](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxw) | 4.9 | 138.3 | 2026-12-08 05:55 |
+| 18 | [18 km NNE of Labuan Lombok, Indonesia](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugww) | 5.0 | 10.0 | 2026-12-08 01:03 |
+| 19 | [2 km ESE of Tarragona, Philippines](https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9i) | 4.6 | 147.0 | 2026-12-07 12:22 |
+
+<!-- /regional-events -->
+
+</details>
+
+[Explore this snapshot in the local globe](http://127.0.0.1:8210/?snapshot=usgs-ea1def187877fe8a&country=IDN&cam=118,-2,10300000,0,-1.570796) · [Regional GeoJSON](docs/maps/indonesia.geojson) · [All 105 epicentres](docs/maps/earthquakes.geojson) · [Three modelled shipping routes](docs/maps/routes.geojson)
 
 ### Can you find the largest and deepest earthquakes?
 
 <details>
 <summary>Hint · Look around Tobelo and the Sulu Sea</summary>
 
-Six events reached M5.0. Zoom in northwest of Tobelo to separate the nearby markers. Compare those depths with the orange point south-southeast of Tabiauan.
+Six events reached M5.0. Compare the depths of events 5, 7 and 9 northwest of Tobelo with event 14 south-southeast of Tabiauan.
 
 </details>
 
@@ -75,8 +86,8 @@ Six events reached M5.0. Zoom in northwest of Tobelo to separate the nearby mark
 
 | Record | Location | Magnitude | Depth | UTC |
 | --- | --- | ---: | ---: | --- |
-| [Largest magnitude](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ua) | 199 km NW of Tobelo, Indonesia | **5.4** | 51.3 km | 12 Dec, 11:20 |
-| [Greatest depth](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77) | 268 km SSE of Tabiauan, Philippines | 5.3 | **544.1 km** | 9 Dec, 11:07 |
+| [5 · Largest magnitude](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ua) | 199 km NW of Tobelo, Indonesia | **5.4** | 51.3 km | 12 Dec, 11:20 |
+| [14 · Greatest depth](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77) | 268 km SSE of Tabiauan, Philippines | 5.3 | **544.1 km** | 9 Dec, 11:07 |
 
 The deeper event occurred more than ten times as far below the surface. Magnitude measures event size. Depth measures how far below the surface the earthquake began.
 

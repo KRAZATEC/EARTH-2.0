@@ -5,6 +5,8 @@ import re
 from urllib.parse import parse_qs, urlsplit
 from xml.etree import ElementTree
 
+from PIL import Image
+
 from earth.db import ROOT
 
 README = (ROOT / "README.md").read_text(encoding="utf-8")
@@ -24,17 +26,28 @@ def test_readme_links_and_previews():
     ElementTree.parse(ROOT / "docs/media/earth.svg")
 
 
-def test_embedded_map(client):
-    inline = json.loads(README.split("```geojson\n")[1].split("\n```")[0])
+def test_regional_map(client):
+    assert "```geojson" not in README.lower()
+    assert "docs/media/indonesia.png" in LINKS
+    assert "docs/maps/indonesia.geojson" in LINKS
+    with Image.open(ROOT / "docs/media/indonesia.png") as image:
+        assert image.format == "PNG"
+        image.verify()
+    points = json.loads((ROOT / "docs/maps/indonesia.geojson").read_bytes())["features"]
+    table = README.split("<!-- regional-events -->")[1].split("<!-- /regional-events -->")[0]
+    rows = re.findall(r"^\| \d+ \| .+$", table, re.MULTILINE)
     regional = next(urlsplit(link) for link in LINKS if "/v1/events?" in link)
     result = client.get(regional.path + "?" + regional.query)
     assert result.status_code == 200
     expected = {item["id"]: item for item in result.json()["features"]}
-    assert len(expected) == len(inline["features"]) == 19
-    assert sum(p["properties"]["Magnitude"] >= 5 for p in inline["features"]) == 6
-    for point in inline["features"]:
+    assert len(expected) == len(points) == len(rows) == 19
+    assert sum(p["properties"]["Magnitude"] >= 5 for p in points) == 6
+    for number, point in enumerate(points, 1):
         props = point["properties"]
         row = expected[props["USGS"]]
+        assert rows[number - 1].startswith(f"| {number} | ")
+        assert row["properties"]["url"] in rows[number - 1]
+        assert props["UTC"] in rows[number - 1]
         assert row["geometry"] == point["geometry"]
         assert row["properties"]["magnitude"] == props["Magnitude"]
         assert round(row["properties"]["depth_km"], 2) == props["Depth (km)"]
